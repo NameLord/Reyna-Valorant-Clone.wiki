@@ -11,5 +11,5 @@ More on: https://valorant.fandom.com/wiki/Spectre
 you can 1 shoot people in head.
 More on: https://valorant.fandom.com/wiki/Vandal
 
-[Operator] what to say about this? shitt cool 1 shoot bop ez pz.
+[Operator] what to say about this? shitt cool 1 shoot bop ez pz. but be carefully that recoil is f.,...
 More on: https://valorant.fandom.com/wiki/Operator
