@@ -1,3 +1,10 @@
+## Keybinds for guns
+- Sheriff = Key 1
+- Spectre = Key 2
+- Vandal = Key 3
+- Operator = Key 4
+
+
 [Sheriff] is like a deagle
 does damage based on range and does really cool things like kill yourself
 bro...
