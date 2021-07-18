@@ -14,4 +14,3 @@ Planinderite on enemy death. here are all the ranks available.
 7. **[Master]** You can get **11.5 Planinderite** per Kill.  **(Require 2400+ Rank Points)**
 8. **[Grand Master]** You can get **13.5 Planinderite** per Kill.  **(Require 2900+ Rank Points)**
 9. **[Grand Totalium]** You can get **15.5 Planinderite** per Kill.  **(Require 4000+ Rank Points)**
-10. **[Godinium]** You can get **20 Planinderite** per Kill. **(Require 8000+ Rank Points)**
