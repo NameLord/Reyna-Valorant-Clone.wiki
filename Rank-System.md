@@ -1,7 +1,7 @@
 # NOT AVAILABLE BELOW 0.0.1.3
 
 * We're introducing Rank System where you can rank up and gain more planinderite on enemy death.
-* Everytime you kill you gain as default 3 Planinderite and 15 Rank Points but if you rank up to Iron and up you will get 3+ Planinderite for example on iron you can get 4 
+* Everytime you kill an enemy you gain as default 3 Planinderite and 15 Rank Points but if you rank up to Iron and up you will get 3+ Planinderite for example on iron you can get 4 
 Planinderite on enemy death. here are all the ranks available.
 
 * Ranks Available
