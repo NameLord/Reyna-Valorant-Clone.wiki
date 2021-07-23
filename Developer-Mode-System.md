@@ -5,6 +5,7 @@
 ### You are limited by
 - You are not able to save the game upon exiting the game.
 - You are not able to rank up. the rank points will remain 0.
+- You cannot disable again Developer mode to disable it just re-open the game.
 
 ### With Developer mode you have
 - You cannot get banned by using cheats.
