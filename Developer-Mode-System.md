@@ -7,6 +7,7 @@
 - You are not able to rank up. the rank points will remain 0.
 
 ### With Developer mode you have
+- You cannot get banned by using cheats.
 - Infinite Level
 - Infinite Planinderite
 - Infinite Kills
