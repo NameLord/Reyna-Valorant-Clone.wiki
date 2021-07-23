@@ -1,6 +1,6 @@
 ## Available only for 0.0.1.5 And Up
 - To activate console press F5
-- You can activate developer mode by writing in console **Game_DeveloperMode: true/false**
+- You can activate developer mode by writing in console **Game_DeveloperMode true/false**
 
 ### You are limited by
 - You are not able to save the game upon exiting the game.
