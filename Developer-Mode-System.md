@@ -1,4 +1,4 @@
-## Available only for 0.0.1.5 And Up
+## Available only for 0.0.1.5 [No Longer usable on 1.6]
 - To activate console press F5
 - You can activate developer mode by writing in console **Game_DeveloperMode,1**
 
