@@ -1,5 +1,6 @@
 Q & A
 Question And Answers
+EZ = Eazy Explanation
 
 ---
 Q = Is this game free? and also where i can download the game?
@@ -29,8 +30,16 @@ A = 0.0.1.5 Version in the 1.6 is removed.
 
 ---
 
-Q = God dammet George Why the game is on Little resolution??
+Q = God dammet George Why the game is on Small resolution??
 A = Thats because i've built it for my resolution because i have `1366x768` but in future i will add an settings button where
 you could set on fullscreen. So you can see Better.
+
+---
+
+Q = Can you tell me where the game data is saved?
+A = the data save files can be found at `%appdata%\ReynaValorant`
+EZE = Seryously are you a kid? if yes go to
+`C:\Users\yourname\AppData\Roaming\ReynaValorant`
+
 
 ---
