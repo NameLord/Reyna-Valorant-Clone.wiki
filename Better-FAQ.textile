@@ -14,6 +14,13 @@ Multiplayer.
 
 ---
 
+Q = Can i support this game in any financial way? pretty please?
+A = NO, i im doiing this to learn about GMS but if your'e seeing how many hours i have in steam you may ask me
+You have that many hours and your'e making shitty games?
+And answer is Yes i do make shitty games because i im STILL LEARNING KIDS.
+
+---
+
 Q = Is the game ever be Modded?
 A = I don't think so. since this is made for Competitive , Grind for Rank. And have fun.
 
@@ -36,9 +43,14 @@ you could set on fullscreen. So you can see Better.
 
 ---
 
+Q = How much will you work on this game?
+A = I don't know for sure but if i will ever stop working on the game i will upload the source code so you can maintain it.
+
+---
+
 Q = Can you tell me where the game data is saved?
 A = the data save files can be found at `%appdata%\ReynaValorant`
-EZE = Seryously are you a kid? if yes go to
+EZ = Seryously are you a kid? if yes go to
 `C:\Users\yourname\AppData\Roaming\ReynaValorant`
 
 
