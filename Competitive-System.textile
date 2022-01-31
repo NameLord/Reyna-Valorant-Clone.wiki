@@ -2,18 +2,18 @@ Available on 2.0 Version
 
 ---
 
-Pros
+   [Pros]
 
-Each Enemy kill grants 14 Rank-Points
+-Each Enemy kill grants 14 Rank-Points
 
 ---
 
-Cons
-Each Ammo consumed will decrease by 1 rank point
-Using Abbilities while not ulted decreases rank points by 15
-Leaving the room or pressing Escape button you will have penalty of 5 minutes.
-Leaving again room or escape increases its penalty time.
-If you die by having minimum of 10 kills you will lose 500 Rank-Points
-You MUST die to finish 
+   [Cons]
+-Each Ammo consumed will decrease by 1 rank point
+-Using Abbilities while not ulted decreases rank points by 15
+-Leaving the room or pressing Escape button you will have penalty of 5 minutes.
+-Leaving again room or escape increases its penalty time.
+-If you die by having minimum of 10 kills you will lose 500 Rank-Points
+-You MUST die to finish 
 
 ---
