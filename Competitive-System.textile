@@ -12,8 +12,8 @@ This will not be included in Endless
    [Cons]
 -Each Ammo consumed will decrease by 1 rank point
 -Using Abbilities while not ulted decreases rank points by 15
--Leaving the room or pressing Escape button you will have penalty of 5 minutes.
--Leaving again room or escape increases its penalty time.
+-Leaving the room you will have penalty of 5 minutes.
+-Leaving again the room increases its penalty time.
 -If you die by having minimum of 5 kills you will lose 500 Rank-Points
 -You MUST die to finish 
 
