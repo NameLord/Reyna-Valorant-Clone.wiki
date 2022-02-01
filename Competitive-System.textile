@@ -14,7 +14,7 @@ This will not be included in Endless
 -Using Abbilities while not ulted decreases rank points by 15
 -Leaving the room or pressing Escape button you will have penalty of 5 minutes.
 -Leaving again room or escape increases its penalty time.
--If you die by having minimum of 10 kills you will lose 500 Rank-Points
+-If you die by having minimum of 5 kills you will lose 500 Rank-Points
 -You MUST die to finish 
 
 ---
