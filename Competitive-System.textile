@@ -5,7 +5,7 @@ This will not be included in Endless
 
    [Pros]
 
--Each Enemy kill grants 14 Rank-Points
+-Each Enemy kill grants 23 Rank-Points
 
 ---
 
