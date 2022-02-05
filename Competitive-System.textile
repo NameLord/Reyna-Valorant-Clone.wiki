@@ -1,20 +1,20 @@
 Available on 2.0 Version
+Same as Endless but with higher stakes
 This will not be included in Endless
 
 ---
 
    [Pros]
 
--Each Enemy kill grants 23 Rank-Points
+-Each Enemy kill grants 32 Rank-Points
 
 ---
 
    [Cons]
--Each Ammo consumed will decrease by 1 rank point
--Using Abbilities while not ulted decreases rank points by 15
--Leaving the room you will have penalty of 5 minutes.
--Leaving again the room increases its penalty time.
--If you die by having minimum of 5 kills you will lose 500 Rank-Points
--You MUST die to finish 
+-Require Level 30
+-Each Ammo consumed will decrease by 2 rank point
+-Leaving the room or pressing escape will get you penalty of 5 minutes.
+-**If you die by having minimum of 10 kills you will lose 500 Rank-Points**
+-If you want to finish just die
 
 ---
