@@ -1,12 +1,11 @@
 Available on 2.0 Version
-Same as Endless but with higher stakes
+**Same as Endless but with Higher Stakes**
 This will not be included in Endless
 
 Require you to have Level 30
 Each Enemy Killed grants you 42 Rank Points
 Each Ammo consumed will decrease by 2 rank point
-Leaving the room or pressing escape will get you penalty of 5 minutes.
-**If you die by having minimum of 5 kills you will lose 500 Rank-Points**
+Leaving the room or pressing escape will get you penalty of 5 minutes and lose 500 Rank Points
 
 
-If you want to finish just die
+**If you want to finish just die**
