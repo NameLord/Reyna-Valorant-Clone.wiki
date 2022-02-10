@@ -1,4 +1,4 @@
-Available on 2.0 Version
+Available on 1.9 Version
 **Same as Endless but with Higher Stakes**
 This will not be included in Deathmatch
 
