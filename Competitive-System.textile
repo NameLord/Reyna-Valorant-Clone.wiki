@@ -1,5 +1,5 @@
 Available on 1.9 Version
-**Same as Endless but with Higher Stakes**
+**Same as Deathmatch but with Higher Stakes**
 This will not be included in Deathmatch
 
 Require you to have Level 30
