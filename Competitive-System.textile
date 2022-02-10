@@ -6,6 +6,7 @@ Require you to have Level 30
 Each Enemy Killed grants you 42 Rank Points
 Each Ammo consumed will decrease by 2 rank point
 Leaving the room or pressing escape will get you penalty of 5 minutes and lose 1.5% Rank Points
+Exiting the game while having Penalty On will result in More Loss *2% Rank Points*
 
 
-**If you want to finish just die**
+**[IF YOU WANT TO FINISH JUST DIE]**
