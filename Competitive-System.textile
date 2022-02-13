@@ -8,7 +8,7 @@ Each Ammo consumed will decrease by 2 rank point
 Leaving the room or pressing escape will get you penalty of 5 minutes and lose 500 Rank Points
 Also on enemy kill gives you 3 Sheriff Ammo , 4 Spectre , 2 Vandal and 1 Operator Ammo The max capacity of the guns won't be increased.
 
-**-READ-**
+**READ**
 Exiting the game while having Penalty On will result in More Loss  *1K Rank Points*
 Closing the game while on competitive will result in mass loss  *2.5K Rank Points*
 
