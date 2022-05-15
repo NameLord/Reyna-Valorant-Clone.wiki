@@ -11,4 +11,4 @@
 - **BigAgent** 0 or 1 -> Makes the agent bigger and thiccer for your pleasure
 - **NoRecoil** 0 or 1 -> No recoil means that the recoil will stay 0 which means it no longer goes the gun up
 - **BigRecoil** 0 or 1 -> Self-explanatory isn't it? waw kids you don't really know what this is, well it makes every gun has big recoil which means when you shoot the recoil goes from 0 to max 45
-- **OneShoot** 0 or 1 -> Makes everything One-Shoot that includes you too bitch.
+- **OneShoot** 0 or 1 -> Makes everything One-Shoot that includes you too bitch. its funny that it will bypass the infinite health which it is useless if you have that on
