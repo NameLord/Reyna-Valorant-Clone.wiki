@@ -2,7 +2,7 @@
 - The mods are Pre-made by me -> NGeorge#5042
 - mods can be enabled from `%appdata% -> Reyna Valorant -> Game_UserMods.ini`
 
-### Mods
+### Features
 - SmallAgent 0 or 1 [Default 0] -> If you shoot anywhere it will automatically be redirected to a random enemy
 - InfiniteHealth 0 or 1 [Default 0] -> If enabled you will have infinite Health
 - InfiniteAbbilities 0 or 1 [Default 0] -> Same as infinite health but with abbilities
