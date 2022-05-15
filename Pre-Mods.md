@@ -4,7 +4,7 @@
 - Everything is Default meant -> 0 if you want to enable some of the features you may need to enable the first thing and its `Enable_Mods` Set it to 1, then you can enable the features by changing the number 0 to 1
 
 ### Features
-- **SmallAgent** 0 or 1 -> If you shoot anywhere it will automatically be redirected to a random enemy
+- **Auto_AimbotHit** 0 or 1 -> If you shoot anywhere it will automatically be redirected to a random enemy
 - **InfiniteHealth** 0 or 1 -> If enabled you will have infinite Health
 - **InfiniteAbbilities** 0 or 1 -> Same as infinite health but with abbilities
 - **SmallAgent** 0 or 1 -> Makes the agent smaller it is not reccomended to have both enabled
