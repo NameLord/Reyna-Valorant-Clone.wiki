@@ -1,4 +1,4 @@
-- **This feature will be released on 2.1**
+- **This feature will be released on Unknow Version**
 - The mods are Pre-made by me -> NGeorge#5042
 - mods can be enabled from `%appdata% -> Reyna Valorant -> Game_UserMods.ini`
 - Everything is Default meant -> 0 if you want to enable some of the features you may need to enable the first thing and its `Enable_Mods` Set it to 1, then you can enable the features by changing the number 0 to 1
