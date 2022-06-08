@@ -5,7 +5,7 @@
 - R = Reload Weapon
 - V = Show Stats [Available 0.0.1.9]
 - Middle Click = Place Teleport Point [Available 0.0.2.0]
-- Shift = Teleport to the Point Placed [Available 0.0.2.0]
+- Shift = Teleport to the Point Placed One-Time (Replenish by Ace-ing) [Available 0.0.2.0]
 ## Player Guns Controls
 - 1 = Sheriff
 - 2 = Spectre
