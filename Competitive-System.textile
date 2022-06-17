@@ -1,9 +1,9 @@
-Available on 1.9 Version
+Available on 1.9 Version and Above
 **Same as Deathmatch but with Higher Stakes**
 This will not be included in Deathmatch
 
 Each Enemy Killed grants you 42 Rank Points
-Each Ammo consumed will decrease by 2 rank point
+Each Ammo consumed will decrease by 2 rank points
 Also on enemy kill gives you 3 Sheriff Ammo , 4 Spectre , 2 Vandal and 1 Operator Ammo The max capacity of the guns won't be increased.
 
 **READ**
