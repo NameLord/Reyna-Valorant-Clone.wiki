@@ -1,4 +1,7 @@
 Available on 1.9 Version and Above
+
+OLD BELOW 2.3
+```
 **Same as Deathmatch but with Higher Stakes**
 This will not be included in Deathmatch
 
@@ -10,8 +13,14 @@ Also on enemy kill gives you 3 Sheriff Ammo , 4 Spectre , 2 Vandal and 1 Operato
 Leaving the room or pressing escape will get you penalty of 5 minutes and lose 500 Rank Points
 Exiting the game while having Penalty On will result in More Loss  *1K Rank Points*
 Closing the game while on competitive will result in mass loss  *2.5K Rank Points*
+```
+NEW ABOVE 2.4
+Enemy Killed Grants 1 Point
+Hitting Enemies with Gun Bullet also Grants 1 Point
+Using abilities Grants 0.1 Point
 
-
+Leaving the Room when No Dead Occur Grants Penalty of 5 Minute + Losing Access to Rank.
+Same as closing the game.
 
 
 **[IF YOU WANT TO FINISH JUST DIE]**
