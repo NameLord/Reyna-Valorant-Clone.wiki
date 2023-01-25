@@ -15,7 +15,10 @@ Exiting the game while having Penalty On will result in More Loss  *1K Rank Poin
 Closing the game while on competitive will result in mass loss  *2.5K Rank Points*
 ```
 NEW ABOVE 2.4
-Enemy Killed Grants 1 Point
+Some Limitations before playing, in this gamemode
+Abilities that are not related to Reyna will be disabled such as Toxic Screen Wall.
+
+Enemy Killed Grants 1 Point And 2 Sheriff Bullets , 4 Spectre Bullets , 2 Vandal Bullets , 1 Operator Bullet
 Hitting Enemies with Gun Bullet also Grants 1 Point
 Using abilities Grants 0.1 Point
 
