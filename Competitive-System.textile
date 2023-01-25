@@ -19,6 +19,10 @@ Enemy Killed Grants 1 Point
 Hitting Enemies with Gun Bullet also Grants 1 Point
 Using abilities Grants 0.1 Point
 
+When Dead Occur all the points Collected will be converted into Rank Points
+For Each Point Grants .4 Rank Points This may WIP Balancing or Nerfing.
+
+**READ**
 Leaving the Room when No Dead Occur Grants Penalty of 5 Minute + Losing Access to Rank.
 Same as closing the game.
 
