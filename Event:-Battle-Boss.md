@@ -10,7 +10,7 @@
 
 ## Phase 1 -> 100K Health
 - The Dwarf Star becomes invincible and Spawn 6 Enemies around the Star each 30 seconds
-If all the enemies spawned are killed Dwarf Star becomes vurnerable again.
+- If all the enemies spawned are killed Dwarf Star becomes vurnerable again.
 
 ## Phase 2 -> 75K Health
 - Same as Phase 1
