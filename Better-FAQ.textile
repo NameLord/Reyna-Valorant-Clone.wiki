@@ -21,8 +21,9 @@ And answer is Yes i do make shitty games because i im STILL LEARNING KIDS.
 
 ---
 
-Q = Is the game ever be Modded?
-A = Yes there will be BUT with limited features.
+Q = Can this game have mods? or to make mods?
+A = Yes of course you will need GML Language Knowledge and how this game works. you can get reference by downloading the old source code and look inside it..
+as for downloading mods, it will be possible by submitting to dm. and if your'e gonna be approved it will be posted in the server's channel.
 
 ---
 
