@@ -2,7 +2,7 @@
 - Full Potential Unlocked, You now deal 50% more Damage to Enemies
 
 ## Solar Throneband
-- +15 Sheriff Damage | -12 Vandal Damage
+- +15 Sheriff Damage & -4.5 Recoil Increment | -12 Vandal Damage
 
 # Gems
 - Gems are unique way of Improving Weapon(s) Max Capacity with a Curse on them.
