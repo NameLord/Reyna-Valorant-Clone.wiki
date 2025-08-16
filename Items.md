@@ -4,6 +4,8 @@
 ## Solar Throneband
 - +15 Sheriff Damage & -4.5 Recoil Increment | -12 Vandal Damage
 
+## Tryfurcated Spark
+
 # Gems
 - Gems are unique way of Improving Weapon(s) Max Capacity with a Curse on them.
 
