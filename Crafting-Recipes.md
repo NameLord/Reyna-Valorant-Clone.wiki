@@ -1,3 +1,8 @@
+# Advanced Crafting Module
+- x80 Copper Ingots
+- x25 Iron Ingots
+- x8 Adamantium Ingots
+
 ## True Magazine Gem
 - x5 Iron Ingots
 - x2 Gold Ingots
@@ -16,7 +21,7 @@
 - x3 Adamantium Ingots
 
 
-## Stellar Magazine Gem
+## Stellar Magazine Gem - Requires [ Advanced Crafting Module ]
 - x1 Omega Magazine Gem
 - x20 Gold Ingots
 - x20 Adamantium Ingots
@@ -27,3 +32,24 @@
 - x15 Iron Ingots
 - x2 Cobalt Ingots
 - x8 Gold Ingots
+
+## Book of Anexa
+- x10 Copper Ingots
+- x2 Gold Ingots
+- x1 Cobalt Ingot
+
+## Solar Equinox
+- x15 Gold Ingots
+- x5 Cobalt Ingots
+- x2 Adamantium Ingots
+
+## Lunar Equinox
+- x2 Adamantium Ingots
+- x5 Cobalt Ingots
+- x15 Gold Ingots
+
+## Universal Equinox - Requires [ Advanced Crafting Module ]
+- x1 Solar Equinox
+- x1 Lunar Equinox
+- x1 Book of Anexa
+- x1 Stellarium
