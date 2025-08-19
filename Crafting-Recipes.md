@@ -1,4 +1,4 @@
-# Advanced Crafting Module
+# Advanced Crafting Permit Module
 - x80 Copper Ingots
 - x25 Iron Ingots
 - x8 Adamantium Ingots
@@ -21,7 +21,7 @@
 - x3 Adamantium Ingots
 
 
-## Stellar Magazine Gem - Requires [ Advanced Crafting Module ]
+## Stellar Magazine Gem - Requires [ Advanced Crafting Permit Module ]
 - x1 Omega Magazine Gem
 - x20 Gold Ingots
 - x20 Adamantium Ingots
@@ -48,7 +48,7 @@
 - x5 Cobalt Ingots
 - x15 Gold Ingots
 
-## Universal Equinox - Requires [ Advanced Crafting Module ]
+## Universal Equinox - Requires [ Advanced Crafting Permit Module ]
 - x1 Solar Equinox
 - x1 Lunar Equinox
 - x1 Book of Anexa
