@@ -47,3 +47,8 @@ Q = Can you tell me where the game data is saved?
 A = Go to %appdata% and look all the way down the name ReynaValorant
 
 ---
+
+Q = George...... When Updates and how much does it take to release an update ?? why it always or sometimes a year or 2 ?
+A = Depends on a lot of things.. Better ask in the Official LFK Dev Discord Server.
+
+---
