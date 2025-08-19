@@ -64,3 +64,9 @@
 - x5 Sulfphur
 - x1 Iron Ingot
 - x2 Copper Ingots
+
+## Book of Recoilness
+- x15 Sulfphur
+- x60 Copper Ingots
+- x5 Adamantium Ingots
+- x10 Cobalt Ingots
