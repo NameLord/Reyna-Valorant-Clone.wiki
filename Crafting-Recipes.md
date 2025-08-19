@@ -53,3 +53,14 @@
 - x1 Lunar Equinox
 - x1 Book of Anexa
 - x1 Stellarium
+
+## Tryfurcated Spark
+- x200 Gunpowder
+- x10 Adamantium Ingots
+- x20 Cobalt Ingots
+
+## Gunpowder
+- x5 Coal
+- x5 Sulfphur
+- x1 Iron Ingot
+- x2 Copper Ingots
