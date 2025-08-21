@@ -1,6 +1,7 @@
 ## Read Carefully
 - You can play up to 2 Times after that the gamemode is disabled.
 - If completed grants you %% Rank Points & Book of Anexa Item to Start on Deathmatch & Competitive Mode, if completed second time also grants you True Magazine Gem
+- Rewards for this Gamemode will also be enabled on 0.0.2.8
 
 ## Startup Gear
 - x1 Advanced Crafting Permit
