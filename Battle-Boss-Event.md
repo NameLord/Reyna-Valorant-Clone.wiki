@@ -32,8 +32,6 @@
 - Every **`14.5`** Seconds Create a Anti Matter Wave that Insta-Kill
 
 ## Effects
-- Effects doesn't stack.. So for example if you get [ Fiery Burning ] firs then you get second [ Burning ] the [ Burning ] will stay and [ Fiery Burning ] will get removed.
-
 - [ Burning ] Burns the Target for **`1.5`** Health every **`0.2`** Seconds for **`5`** Seconds
 - [ Fiery Burning ] Burns the Target for **`1`** Health every **`0.05`** Seconds for **`2`** Seconds
 - [ Corrupted ] You can't shoot with these Weapons -> Sheriff & Vandal & Operator
