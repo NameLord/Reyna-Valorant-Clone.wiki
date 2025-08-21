@@ -1,4 +1,4 @@
-# Advanced Crafting Permit Module
+# Advanced Crafting Permit Module [ Important ]
 - x80 Copper Ingots
 - x25 Iron Ingots
 - x8 Adamantium Ingots
@@ -83,3 +83,9 @@
 - x200 Gunpowder
 - x55 Iron Ingots
 - x10 Adamantium Ingots
+
+# Limited Gamemode - Battle Boss
+## Obsidian Plate
+- x10 Gold Ingots
+- x10 Cobalt Ingots
+- x4 Adamantium Ingots
