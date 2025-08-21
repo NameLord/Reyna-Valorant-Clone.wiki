@@ -70,3 +70,15 @@
 - x60 Copper Ingots
 - x5 Adamantium Ingots
 - x10 Cobalt Ingots
+
+## Small Bullets Pack
+- x200 Gunpowder
+- x35 Copper Ingots
+- x15 Iron Ingots
+- x2 Adamantium Ingots
+
+## Large Bullets Pack
+- x1 Small Bullets Pack
+- x200 Gunpowder
+- x55 Iron Ingots
+- x10 Adamantium Ingots
