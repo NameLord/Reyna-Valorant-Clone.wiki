@@ -13,5 +13,7 @@
 - Syphons your Health for every **`1`** Point taken from your Health he gets **`500`** every **`12`** Seconds
 
 ## Effects
+- Effects doesn't stack.. So for example if you get [ Fiery Burning ] firs then you get second [ Burning ] the [ Burning ] will stay and [ Fiery Burning ] will get removed.
+
 - [ Burning ] Burns the Target for **`1.5`** Health every **`0.2`** Seconds for **`5`** Seconds
 - [ Fiery Burning ] Burns the Target for **`1`** Health every **`0.05`** Seconds for **`2`** Seconds
