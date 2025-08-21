@@ -60,10 +60,11 @@
 - x20 Cobalt Ingots
 
 ## Gunpowder
-- x5 Coal
-- x5 Sulfphur
+- x2 Coal
+- x2 Sulfphur
 - x1 Iron Ingot
 - x2 Copper Ingots
+- Result: 3 Gunpowder
 
 ## Book of Recoilness
 - x15 Sulfphur
