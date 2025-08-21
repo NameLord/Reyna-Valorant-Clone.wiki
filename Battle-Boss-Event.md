@@ -14,4 +14,4 @@
 
 ## Effects
 - [ Burning ] Burns the Target for **`1.5`** Health every **`0.2`** Seconds for **`5`** Seconds
-- [ Fiery Burning ] Burns the Target for **`2`** Health every **`0.05`** Seconds for **`2`** Seconds
+- [ Fiery Burning ] Burns the Target for **`1`** Health every **`0.05`** Seconds for **`2`** Seconds
