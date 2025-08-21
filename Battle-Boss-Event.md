@@ -24,14 +24,25 @@
 - x1 Stellarium
 
 ## Phase 1 - At 50K Health ** `
+- Has a Total of 5% Damage Reduction
 - Every **`5`** Seconds Spawn in the Middle a **`Soul Orb`**
 - Shoots  **`Collateral Bullet`** that deals **`8`** Damage on Hit & Apply **`Burning Effect`** every **`0.3`** Seconds After Shooting 20 times, Shoot a **`Homing Collateral Bullet`** that deals **`5`** Damage on Hit & Apply **`Fiery Burning Effect`**
 - Syphons your Health for every **`1`** Point taken from your Health he gets **`500`** every **`12`** Seconds
 
 ## Phase 2 - At 35K Health
+- Has a Total of 20% Damage Reduction
 - Every **`5`** Seconds Spawn in the Middle a **`Soul Orb`**
 - Every **`6.5`** Seconds Create a Growing Supernova Wave Dealing that inflicts [ Corrupted ] for 2.5 Second
 - Every **`14.5`** Seconds Create a Anti Matter Wave that Insta-Kill
+
+## Phase 3 - At 20K Health
+- Has a Total of 40% Damage Reduction
+
+## Phase 4 - At 5K Health
+- Has a Total of 65% Damage Reduction
+
+## Phase 5 - At 1K Health
+- Has a Total of 90% Damage Reduction
 
 ## Effects
 - [ Burning ] Burns the Target for **`1.5`** Health every **`0.2`** Seconds for **`5`** Seconds
