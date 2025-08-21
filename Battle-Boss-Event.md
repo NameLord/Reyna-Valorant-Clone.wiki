@@ -3,6 +3,12 @@
 - If completed grants you %% Rank Points & Book of Anexa Item to Start on Deathmatch & Competitive Mode, if completed second time also grants you True Magazine Gem
 - Rewards for this Gamemode will also be enabled on 0.0.2.8
 
+## New Items - Only for this Gamemode
+- Book of Infinitode [ Free ]
+- Obsidian Plate
+- Kreton of Xhapoor
+- Dimensional Orb
+
 ## Startup Gear
 - x1 Book of Infinitode
 - x1 Advanced Crafting Permit
