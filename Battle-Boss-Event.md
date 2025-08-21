@@ -9,8 +9,9 @@
 
 ## Phase 1 - At 50K Health ** `
 - Every **`5`** Seconds Spawn in the Middle a **`Soul Orb`**
-- Shoots  **`Collateral Bullet`** that deals **`8`** Damage on Hit & Apply **`Burning Effect`** every **`0.3`** Seconds
+- Shoots  **`Collateral Bullet`** that deals **`8`** Damage on Hit & Apply **`Burning Effect`** every **`0.3`** Seconds After Shooting 20 times, Shoot a **`Homing Collateral Bullet`** that deals **`5`** Damage on Hit & Apply **`Fiery Burning Effect`**
 - Syphons your Health for every **`1`** Point taken from your Health he gets **`500`** every **`12`** Seconds
 
 ## Effects
 - [ Burning ] Burns the Target for **`1.5`** Health every **`0.2`** Seconds for **`5`** Seconds
+- [ Fiery Burning ] Burns the Target for **`2`** Health every **`0.05`** Seconds for **`2`** Seconds
