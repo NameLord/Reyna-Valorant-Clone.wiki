@@ -7,6 +7,8 @@
 - Book of Infinitode [ Free ]
 - Obsidian Plate
 - Kreton of Xhapoor
+- Rebirth of Life
+- Anti Life Material
 - Dimensional Orb
 
 ## Startup Gear
