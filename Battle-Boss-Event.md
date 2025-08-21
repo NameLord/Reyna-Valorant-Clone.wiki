@@ -32,19 +32,21 @@
 ## Phase 2 - At 35K Health
 - Has a Total of 20% Damage Reduction
 - Every **`5`** Seconds Spawn in the Middle a **`Soul Orb`**
-- Every **`6.5`** Seconds Create a Growing Supernova Wave Dealing that inflicts [ Corrupted ] for 2.5 Second
-- Every **`14.5`** Seconds Create a Anti Matter Wave that Insta-Kill
+- Every **`14.5`** Seconds Create an Anti Matter Wave that Insta-Kill you if touched
+- Launches Waves of Radiating Light towards you inflicting **`Burning Effect`** & **`Fiery Burning Effect`** every 1 Second
 
 ## Phase 3 - At 20K Health
 - Has a Total of 40% Damage Reduction
+- Every **`4.5`** Seconds Spawn in the Middle a **`Soul Orb`**
 
 ## Phase 4 - At 5K Health
 - Has a Total of 65% Damage Reduction
+- Every **`4`** Seconds Spawn in the Middle a **`Soul Orb`**
 
 ## Phase 5 - At 1K Health
 - Has a Total of 90% Damage Reduction
+- Every **`3`** Seconds Spawn in the Middle a **`Soul Orb`**
 
 ## Effects
 - [ Burning ] Burns the Target for **`1.5`** Health every **`0.2`** Seconds for **`5`** Seconds
 - [ Fiery Burning ] Burns the Target for **`1`** Health every **`0.05`** Seconds for **`2`** Seconds
-- [ Corrupted ] You can't shoot with these Weapons -> Sheriff & Vandal & Operator
