@@ -85,7 +85,7 @@
 - x10 Adamantium Ingots
 
 # Limited Gamemode - Battle Boss
-## Obsidian Plate
+## Obsidian Device
 - x10 Gold Ingots
 - x10 Cobalt Ingots
 - x4 Adamantium Ingots
