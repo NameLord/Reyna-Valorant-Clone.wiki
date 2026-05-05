@@ -1,3 +1,4 @@
+## This is removed in 0.0.2.6 & Above
 # Advanced Crafting Permit Module [ Important ]
 - x80 Copper Ingots
 - x25 Iron Ingots
