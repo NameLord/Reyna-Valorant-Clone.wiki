@@ -1,4 +1,4 @@
-## This is removed in 0.0.2.6 & Above
+## This is removed in 0.0.2.6 & Above [ I keep this since if anyone decides to play older version they can now know what items might require crafting ]
 # Advanced Crafting Permit Module [ Important ]
 - x80 Copper Ingots
 - x25 Iron Ingots
